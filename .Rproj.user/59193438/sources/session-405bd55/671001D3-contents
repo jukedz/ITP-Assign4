@@ -1,0 +1,102 @@
+---
+title: "ITP-Shopify Store - Assignment 4 - Collections and Navigation"
+author: "Julie Diaz"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    code-fold: true
+    code-tools: true
+    embed-resources: true
+    theme: none
+    css: styles.css
+editor: visual
+execute: 
+  freeze: auto
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+# Introduction
+
+This report documents the collections and navigation structure built for **Juke Vintage**, my personal secondhand and vintage clothing resale Shopify store. The goal of this assignment was to organize the store so customers can browse easily, and to reflect on how a category-based structure could apply to the CPP Farm Store consulting project.
+
+> "Good merchandising is invisible. The customer just feels like they found what they were looking for without trying." This idea guided every decision below.
+
+# Collections and Categories
+
+Juke Vintage is organized into three collections: **Clothing**, **Footwear**, and **Bags and Accessories**. Each collection was built directly in the Shopify admin under Products \> Collections.
+
+::: callout-note
+## Why three collections?
+
+Three collections keep the store simple enough to browse in seconds while still covering every product type currently in stock (10 items total).
+:::
+
+## Collections in the Shopify Admin
+
+@fig-admin shows all three collections created in the Shopify admin, along with the product count for each.
+
+::: {#fig-admin}
+![Collections list in the Shopify admin](images/Shopify%20Collections%20List%20Screenshot.png){fig-alt="Shopify admin collections list showing Clothing, Footwear, and Bags and Accessories"}
+
+Collections list in the Shopify admin
+:::
+
+## Collection Pages on the Storefront
+
+The tabset below shows each collection page as it appears to a customer on the live storefront.
+
+::: panel-tabset
+## Clothing
+
+![Clothing collection page](images/Clothing%20Customer%20View%20Screenshot.png){fig-alt="Clothing collection page on the Juke Vintage storefront"}
+
+## Footwear
+
+![Footwear collection page](images/Footwear%20Customer%20View%20Screenshot.png){fig-alt="Footwear collection page on the Juke Vintage storefront"}
+
+## Bags and Accessories
+
+![Bags and Accessories collection page](images/Bags%20and%20Accessories%20Customer%20View%20Screenshot.png){fig-alt="Bags and Accessories collection page on the Juke Vintage storefront"}
+:::
+
+# Navigation Menu
+
+The main navigation menu was rebuilt under Content \> Menus in the Shopify admin so that each collection has its own clickable link at the top of every page. @fig-nav shows the finished menu on the storefront, with Home, Contact, Bags and Accessories, Footwear, and Clothing all visible.
+
+::: {#fig-nav}
+![Main navigation menu on the storefront](images/Navigation%20Menu%20Screenshot.png){fig-alt="Main navigation menu on the Juke Vintage storefront showing Home, Contact, Bags and Accessories, Footwear, and Clothing"}
+
+Main navigation menu on the storefront
+:::
+
+# Merchandising Logic
+
+The Juke Vintage store is organized into three collections, Clothing, Footwear, and Bags and Accessories, based on the most natural way customers think about and shop for secondhand fashion. These three categories mirror how most resale and retail clothing stores divide their assortment, making it immediately familiar to anyone who has shopped online before. Clothing groups together tops, dresses, and layering pieces that can be mixed and matched, Footwear consolidates all shoe options in one place regardless of style, and Bags and Accessories brings together carry items at a range of price points from the \$47.95 patchwork tote to the \$210 Coach bag. Grouping products this way also makes the assortment feel intentional and curated rather than a random collection of items.[^1]
+
+[^1]: Price ranges reflect current listed prices in the store as of this assignment.
+
+# Customer Experience
+
+The navigation structure at Juke Vintage is designed to let customers go directly to what they are looking for without having to scroll through all ten products at once. A customer who comes to the store specifically looking for shoes can click Footwear immediately from the top menu and see all three options side by side, making price and style comparison easy. Similarly, a customer browsing for a bag can go straight to Bags and Accessories without being distracted by unrelated items. This kind of category-based browsing reduces friction, shortens the path to purchase, and makes the overall shopping experience feel more organized and professional, which is especially important for building trust with customers who are buying secondhand items from an individual seller.
+
+::: callout-tip
+## Why this matters for trust
+
+Clear organization signals professionalism, which matters even more for an individual secondhand seller than for an established retailer.
+:::
+
+# CPP Farm Store Application Reflection
+
+CPP Farm Store could benefit significantly from organizing its online product catalog into clear, intuitive categories rather than presenting all products in a single undifferentiated list. Natural groupings might include Gift Baskets, Theme Gift Boxes, Fresh Produce, Specialty Foods, and Seasonal Items, reflecting how customers actually think about what they are looking for when they visit the store. A customer shopping for a holiday gift would go straight to Gift Baskets or Seasonal Items, while a regular shopper looking for fresh produce would navigate there without having to search through gift products. Clear categories also make it easier for CPP Farm Store to highlight different parts of its assortment during different times of year, for example featuring a Seasonal Items or Holiday Gifts category more prominently during peak gifting seasons, which supports both customer experience and sales strategy.
+
+# Appendix
+
+-   GitHub Page: [jukedz.github.io/ITP-Assign4/](https://jukedz.github.io/ITP-Assign4/)
+-   GitHub Repo: [github.com/jukedz/ITP-Assign4](https://github.com/jukedz/ITP-Assign4)
